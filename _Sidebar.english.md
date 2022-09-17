@@ -20,7 +20,6 @@ Informations
 </h3>
   
 - **[[Commands]]**
-- **[[Permissions]]**
 - **[[FAQ]]**
 - **[[Common issues|knownissues]]**
 - **[[Servers with WorldSystem|servers-with-worldsystem]]**
