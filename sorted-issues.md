@@ -7,9 +7,7 @@ Issues to tasks
 </p>
 <!-- START WITH USEFUL INFOMATIONS -->
 <p align="side">
-<b>Useful information's:</b>
-<a></a>
-<a></a>
-<a></a>
-<a></a>
+<b>Useful information's:</b>  
 </p>
+● Add adequate JavaDocs to the code
+●
