@@ -31,6 +31,7 @@ Development
 - [[Contribute Code|contribute]]
 - [[Dev FAQ|dev-FAQ]]
 - [[Issues in a sorted way|sorted-issues]]
+- [[Tasks for Trainerlord|trainerlord's-tasks]]
   
 <h4 align="center">
 Wiki writers:
