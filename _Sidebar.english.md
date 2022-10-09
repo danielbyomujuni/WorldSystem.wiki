@@ -28,7 +28,6 @@ Informations
 Development
 </h3>
   
-- [[Changelog|changelog]]
 - [[Contribute Code|contribute]]
 - [[Dev FAQ|dev-FAQ]]
 - [[Issues in a sorted way|sorted-issues]]
