@@ -19,6 +19,7 @@ Tasks
 <p align="center">
 <b>Modify Dependance config to use Json and to be more robust</b>
 <a href="https://github.com/trainerlord/WorldSystem/issues/211">#211</a>
+<a href="../../issues/211">#2121</a>
 <p align="center">
 <a>● More reliable by using Gson instead of yml</a>
 </p>
