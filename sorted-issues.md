@@ -1,4 +1,3 @@
-Page 1 >>
 <h3 align="center">
 Issues to tasks
 </h3>
