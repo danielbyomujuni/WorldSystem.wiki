@@ -9,10 +9,23 @@ Issues to tasks
 <b>Useful information's:</b>  
 </p>
 ● Add adequate JavaDocs to the code  
-
-
-
-
+  
+---
+  
+<p align="center">
+<b>Please close these issues</b>
+<p align="center">
+<a href="../issues/000">#000</a>
+<p align="center">
+<a href="../issues/000">#000</a>
+<p align="center">
+<a href="../issues/000">#000</a>
+<p align="center">
+<a href="../issues/000">#000</a>
+<p align="center">
+<a href="../issues/000">#000</a>
+<p align="center">
+<a href="../issues/000">#000</a>
 
 
  
