@@ -13,7 +13,10 @@ Install & setup
   - [[Configuration|install#Configuration]]  
   - [[config.yml|install#config.yml]]  
   - [[settings.yml|install#settings.yml]]      
-
+  
+<h3 align="side">
+Details
+</h3>  
 - [[Setup world templates|How-to-set-a-template-World?]]
 <h3 align="side">
 Informations
