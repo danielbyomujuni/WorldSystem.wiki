@@ -17,7 +17,9 @@ Install & setup
 <h3 align="side">
 Details
 </h3>  
+  
 - [[Setup world templates|How-to-set-a-template-World?]]
+- [[Placeholder we added|PlaceholderAPI-support]]
 <h3 align="side">
 Informations
 </h3>
