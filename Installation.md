@@ -1,4 +1,3 @@
-## Initial Setup
 1. [Download WorldSystem](https://github.com/danielbyomujuni/WorldSystem/releases)
 2. [Download FastAsyncWorldEdit](https://intellectualsites.github.io/download/fawe.html) if not already installed
 2. Put "WorldSystem.jar" and "FastAsyncWorldEdit.jar" into your <code>plugins</code> folder
