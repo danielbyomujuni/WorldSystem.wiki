@@ -9,10 +9,10 @@
 Install & setup
 </h3>
    
-- [[Install the plugin|install]]
-  - [[Configuration|install#Configuration]]  
-  - [[config.yml|install#config.yml]]  
-  - [[settings.yml|install#settings.yml]]      
+- [[Install the plugin|Installation]]
+  - [[Configuration|Installation#Configuration]]  
+  - [[config.yml|Installation#config.yml]]  
+  - [[settings.yml|Installation#settings.yml]]      
   
 <h3 align="side">
 Details
