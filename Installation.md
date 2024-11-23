@@ -15,30 +15,46 @@
 - If you want to use placeholders you need to install [PlaceholderAPI](https://www.spigotmc.org/resources/6245/)
 ## Configuration
 ###### config.yml
-The config.yml is devided into 3 sections: `General`, `Optimisation` and `World`. 
-Let's start with the `General` section: 
+The config.yml is devided into 3 sections: `General`, `Optimisation` and `World`.  
 ```yml
 prefix: '&8[&3WorldSystem&8] &6'
 ```
-###### Prefix which will be shown before each message
-
-
-
-# Path where the worlds will be saved
+You can change the prefix which will be shown before each message from this plugin.  
+```yml
 worldfolder: 'plugins/WorldSystem/Worlds'
-
-# Name of the languagefile in plugins/WorldSystem/languages/
+```
+Sometimes you don't want the worlds to be saved in your `plugins` folder. In this option it can be changed.  
+> <i>(This feature might get removed)</i>
+```yml
 language: en
+```
+You can set a language here. The plugin already provides following languages:
+- `de` Deutsch
+- `en` English
+- `es` Español
+- `fi` Suomen kieli
+- `fr` Français
+- `hu` Magyar nyelv
+- `ja` 日本語 (Nihongo)
+- `nl` Nederlands 
+- `pl` Polski 
+- `ru` Русский язык (Russkiĭ âzyk) 
+- `zh` 汉语; 漢語 (Hànyǔ)
 
-# If a confirm is needed before auto-update
+However, you can also create your own language by creating a `mylang.yml` and  
+move it to the other languagefiles in `plugins/WorldSystem/languages/`.  
+After setting your messages you can set `language: mylang`.  
+```yml
 need_confirm: true
-
-# Whether WorldSystem should contact the Mojang authserver
-# If not, some unknown playernames will not be displayed
-# eg. in the gui or in /ws info
+```
+If a confirm is needed before auto-update.  
+> **The plugin auto updater is broken, so this has no impact**
+```yml
 contact_authserver: true
-
-# Location where you will be teleported when you leave you world
+```
+Whether WorldSystem should contact the Mojang authserver.  
+If set to false, some unknown playernames will not be displayed in the ´gui´ or in `/ws info`.
+```yml
 spawn:
   gamemode: 2
   spawnpoint:
@@ -49,117 +65,13 @@ spawn:
     z: 0
     yaw: 0
     pitch: 0
-
+```
+Location where you will be teleported when a player leaves a WorldSystem world.  
+This is normally a lobby or hub. `gamemode` has following options:
+- `0` 
+```yml
 # Time in seconds until a request expires
 request_expires: 20
-
-################
-# Optimisation #
-################
-
-# If WorldSystem should load the worlds async if possible (FAWE installed)
-load_worlds_async: true
-
-# When nobody is on a world time until it get unloaded
-unloadingtime: 20
-
-# Time in days after a not used world will be deleted
-# Set to -1 to disable
-delete_after: -1
-
-# Options for the LagSystem:
-# period_in_seconds - how often will be checked for entities in seconds
-# entities_per_world - maximal allowed entities per world
-# garbagecollector - how often will be unused ram be cleared
-lagsystem:
-  period_in_seconds: 10
-  entities_per_world: 350
-  garbagecollector:
-    use: false
-    period_in_minutes: 5
-
-# Options for the database saving player positions
-database:
-  # Which type should be choosen:
-  # 'mysql' or 'sqlite'
-  # You need a working mysql database in order to use this option
-  type: sqlite
-  # How the table with the saved player positions on the playerworlds should be named
-  worlds_table_name: worlds_positions
-  # How the table with the saved player positions on the normal worlds should be named
-  players_table_name: player_positions
-  # how should the uuid cache be stored
-  players_uuids: players_uuids
-
-  # Configure here your mysql connection
-  mysql_settings:
-    host: 127.0.0.1
-    port: 3306
-    username: root
-    password: YOUR_PASSWORD_HERE
-    database: database
-  sqlite_settings:
-    # Where the database file should be located
-    file: 'plugins/WorldSystem/repository.db'
-
-#########
-# World #
-#########
-
-# If true nobody can teleport or change their gamemode a WorldSystem world
-# Except for players with the permissions: ws.gamemode | ws.tp.*
-survival: false
-
-# If true players will teleported to the spawn on join
-spawn_teleportation: true
-
-# Location where you spawn when you join a world
-worldspawn:
-  use_last_location: true
-  use: false
-  spawnpoint:
-    x: 0
-    y: 20
-    z: 0
-    yaw: 0
-    pitch: 0
-
-worldtemplates:
-  # Whether players can decide on different templates
-  multi_choose: false
-  # If multi_choose is disabled, which template should be choosen
-  default: 'template_default'
-  templates:
-    # The "1" can be any key
-    1:
-      # Name of directory in plugins/WorldSystem/worldsources
-      # e.g. this would be plugins/WorldSystem/worldsources/template_default
-      name: 'template_default'
-      # Just remove the permission field if everybody should be able to use this template
-    2:
-      name: 'another_template'
-      # Only players with this exact permission can use and see this template
-      # ws.* will not work with this
-      permission: ws.template.another_template
-      # If this config option is given, 100 is needed to create a world
-      # This amount will then with withdrawn from the player
-      cost: 100
-
-      # Options for random world generation
-      # Here you can configure the world generator of a template
-      generator:
-        # A seed for worldgeneration
-        # Set it to 0 for no seed-useage
-        seed: 0
-        # Environment for the world
-        # Valid inputs are 'NORMAL', 'NETHER' and 'THE_END'
-        environment: NORMAL
-        # Type of the world eg. flat, amplified, ...
-        # Valid types are 'NORMAL', 'VERSION_1_1', 'FLAT', 'AMPLIFIED', 'CUSTOMIZED' or 'LARGE_BIOMES'
-        type: NORMAL
-        # Put in here the name of a generator
-        # If you have one from one plugin
-        generator: ''
 ```
 
 ##### settings.yml
