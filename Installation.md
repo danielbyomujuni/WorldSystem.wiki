@@ -68,10 +68,11 @@ spawn:
 ```
 Location where you will be teleported when a player leaves a WorldSystem world.  
 This is normally a lobby or hub. `gamemode` has following options:
-- `0` 
+- `0` Survival
+- `1` Creative
+- `2` Adventure
+> This will be changed in future versions to `SURVIVAL`, `CREATIVE`, `ADVENTURE` and `SPECTATOR`
 ```yml
-# Time in seconds until a request expires
 request_expires: 20
 ```
-
-##### settings.yml
+Time in seconds until a request expires.
