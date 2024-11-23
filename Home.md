@@ -20,11 +20,11 @@ Welcome to the WorldSystem wiki!
 </p>
 <p align="center">
   <a>» </a>
-  <a href="https://discord.gg/WYz7Qck">Discord Support</a>
+  <a href="https://discord.gg/cmdPMJ8">Discord Support</a>
   <a> «</a>
 </p>
 <p align="center">
   <a>» </a>
-  <a href="https://github.com/trainerlord/WorldSystem">Source Code</a>
+  <a href="https://github.com/danielbyomujuni/WorldSystem">Source Code</a>
   <a> «</a>
 </p>
