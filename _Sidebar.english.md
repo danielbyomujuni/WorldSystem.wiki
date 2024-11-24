@@ -46,6 +46,9 @@ Wiki writers:
   <a href="https://github.com/CrazyCloudCraft/">@CrazyCloudCraft</a>
 </p>
 
+
+> INFO: This wiki only covers WorldSystem versions above 2.4.39. In old versions there are some features missing.
+
   
 
 <!--
