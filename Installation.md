@@ -6,8 +6,8 @@
 > **Version 2.4.20 and higher require Java 17 to run.**  
 > **Version 2.4.38 and higher require Java 21 to run.**
 
-> WARN: Do not install WorldEdit! FastAsyncWorldEdit is a direct replacement.  
-> INFO: This wiki only covers WorldSystem versions above 2.4.39. In old versions there are some features missing.
+> WARN: Do not install WorldEdit if you have FAWE installed! FastAsyncWorldEdit is a direct replacement.  
+> INFO: WorldEdit does also work with this plugin, but FAWE is recommended.  
 
 ## Optional addons
 - If you want money/payment options you need to install [Vault](https://www.spigotmc.org/resources/34315)
