@@ -1,0 +1,3 @@
+- Placeholders don't work
+- BStats don't work
+- There is no auto updater
