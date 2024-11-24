@@ -1,4 +1,3 @@
-## Configuration
 ###### config.yml
 The config.yml is devided into 3 sections: `General`, `Optimisation` and `World`.  
 ```yml
