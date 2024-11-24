@@ -1,0 +1,1 @@
+[Go to the new wiki page](https://github.com/danielbyomujuni/WorldSystem/wiki/Setup-world-templates)
