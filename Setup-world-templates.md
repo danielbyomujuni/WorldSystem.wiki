@@ -75,6 +75,8 @@ worldtemplates:
       name: 'Watermap'
       permission: ws.template.Watermap # Only players with permission have access
       cost: 100 # Player has to pay 100 (Needs Vault installed)
+    3:
+      name: 'OptionalMap'
 [...]
 ```
 **In a nutshell:**
