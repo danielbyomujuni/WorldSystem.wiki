@@ -1,3 +1,5 @@
+
+> INFO: This wiki only covers WorldSystem versions above 2.4.39. In old versions there are some features missing.
 <p align="center">
     <img src="https://github.com/CrazyCloudCraft/worldsystem-depecated/raw/master/.github/Worldsystemlogo_V24X.png" width="700" alt="WorldSystem">
 <p align="center">
@@ -46,8 +48,6 @@ Wiki writers:
   <a href="https://github.com/CrazyCloudCraft/">@CrazyCloudCraft</a>
 </p>
 
-
-> INFO: This wiki only covers WorldSystem versions above 2.4.39. In old versions there are some features missing.
 
   
 
