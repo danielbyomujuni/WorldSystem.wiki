@@ -1,4 +1,3 @@
-> [!NOTE] 
 > **In a nutshell:**  
 > - Put the worlds into worldsources folder  
 > - Put the names in the config.yml under the point templates.  
