@@ -12,8 +12,7 @@
 Install & setup
 </h3>
    
-- [[Install the plugin|Installation]]
-  - [[General Configuration|Installation#Configuration]]
+- [[Installation]]
 - [[Configuration]]
   
 <h3 align="side">
