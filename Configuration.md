@@ -8,7 +8,8 @@ You can change the prefix which will be shown before each message from this plug
 worldfolder: 'plugins/WorldSystem/Worlds'
 ```
 Sometimes you don't want the worlds to be saved in your `plugins` folder. In this option it can be changed.  
-> <i>(This feature might get removed)</i>
+> [!CAUTION]
+> <i>This feature might get removed</i>
 ```yml
 language: en
 ```
@@ -32,6 +33,7 @@ After setting your messages you can set `language: mylang`.
 need_confirm: true
 ```
 If a confirm is needed before auto-update.  
+> [!IMPORTANT]  
 > **The plugin auto updater is broken, so this has no impact**
 ```yml
 contact_authserver: true
