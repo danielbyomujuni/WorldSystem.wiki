@@ -3,6 +3,7 @@
 2. Put "WorldSystem.jar" and "FastAsyncWorldEdit.jar" into your <code>plugins</code> folder
 4. Reboot the server and WorldEdit will generate all necessary files.
 
+> [!INFO]
 > **Version 2.4.20 and higher require Java 17 to run.**  
 > **Version 2.4.38 and higher require Java 21 to run.**
 
