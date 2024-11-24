@@ -1,5 +1,5 @@
 
-> INFO: Only covers WorldSystem v2.4.39 and above.  
+> Only covers v2.4.39 and above.  
 > In old versions are some features missing.
 <p align="center">
     <img src="https://github.com/CrazyCloudCraft/worldsystem-depecated/raw/master/.github/Worldsystemlogo_V24X.png" width="700" alt="WorldSystem">
