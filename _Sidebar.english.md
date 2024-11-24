@@ -2,7 +2,7 @@
 > Only covers v2.4.39 and above.  
 > In old versions are some features missing.
 <p align="center">
-    <img src="https://github.com/CrazyCloudCraft/worldsystem-depecated/raw/master/.github/Worldsystemlogo_V24X.png" width="700" alt="WorldSystem">
+    <img src="https://github.com/danielbyomujuni/WorldSystem/raw/master/.github/Worldsystemlogo_renewed.png" width="700" alt="WorldSystem">
 <p align="center">
   <a>» </a>
   <a href="https://github.com/trainerlord/WorldSystem/wiki">Main page</a>
