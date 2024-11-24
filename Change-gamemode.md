@@ -1,6 +1,6 @@
 At default you should be able to set the gamemode with the standard gamemode command:  
 ```cmd
-/gamemode <gamemode>
+/minecraft:gamemode <gamemode>
 ```  
   
 If you can't, check if you have set following in `config.yml`:  
