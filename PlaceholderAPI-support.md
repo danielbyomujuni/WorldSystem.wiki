@@ -1,9 +1,9 @@
+> [!CAUTION]
+> <i>This feature is broken and doesn't work at the moment.</i>
+
 #### To use following placeholders you need:
 - WorldSystem 2.4.4.2 or higher
 - PlaceholderAPI
-
-> [!CAUTION]
-> <i>This feature is broken and doesn't work at the moment.</i>
 
 |Placeholder|Description|
 |------|-----|
