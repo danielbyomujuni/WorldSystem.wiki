@@ -70,7 +70,7 @@ This is normally a lobby or hub. `gamemode` has following options:
 - `0` Survival
 - `1` Creative
 - `2` Adventure
-> This will be changed in future versions to `SURVIVAL`, `CREATIVE`, `ADVENTURE` and `SPECTATOR`
+- `3` Spectator
 ```yml
 request_expires: 20
 ```
