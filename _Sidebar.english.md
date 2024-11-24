@@ -13,9 +13,8 @@ Install & setup
 </h3>
    
 - [[Install the plugin|Installation]]
-  - [[Configuration|Installation#Configuration]]  
-  - [[config.yml|Installation#config.yml]]  
-  - [[settings.yml|Installation#settings.yml]]      
+  - [[General Configuration|Installation#Configuration]]
+- [[Configuration]]
   
 <h3 align="side">
 Details
@@ -23,14 +22,16 @@ Details
   
 - [[Setup world templates|Setup-world-templates]]
 - [[Use Placeholders|PlaceholderAPI-support]]
+- [[Change gamemode in a world|Change-gamemode]]
+
+
 <h3 align="side">
 Informations
 </h3>
   
-- **[[Commands]]**
-- **[[FAQ]]**
-- **[[Common issues|knownissues]]**
-- **[[Servers with WorldSystem|servers-with-worldsystem]]**
+- [[Commands]]
+- [[FAQ]]
+- [[Common issues|knownissues]]
 
 <h3 align="side">
 Development
