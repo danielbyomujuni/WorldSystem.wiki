@@ -21,8 +21,8 @@ Install & setup
 Details
 </h3>  
   
-- [[Setup world templates|How-to-set-a-template-World?]]
-- [[Placeholder we added|PlaceholderAPI-support]]
+- [[Setup world templates|Setup-world-templates]]
+- [[Use Placeholders|PlaceholderAPI-support]]
 <h3 align="side">
 Informations
 </h3>
@@ -36,9 +36,9 @@ Informations
 Development
 </h3>
   
-- [[Contribute Code|contribute]]
-- [[Dev FAQ|dev-FAQ]]
-- [[Tasks for Trainerlord|trainerlord's-tasks]]
+- [[Contribute code|Contribute]]
+- [[Dev FAQ|Dev-FAQ]]
+- [[Plugin API|Plugin-API]]
   
 <h4 align="center">
 Wiki writers:
