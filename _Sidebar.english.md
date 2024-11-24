@@ -1,5 +1,5 @@
 
-> Only covers v2.4.39 and above.  
+> Only covers v2.4.20 and above.  
 > In old versions are some features missing.
 <p align="center">
     <img src="https://github.com/danielbyomujuni/WorldSystem/raw/master/.github/Worldsystemlogo_renewed.png" width="600" alt="WorldSystem">
