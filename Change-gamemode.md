@@ -11,4 +11,4 @@ survival: true # This blocks gamemode changing in the world.
 
 
 > [!NOTE]
-> If this didn't help search help at the issue tab or discord.
+> If this didn't help search help at the [[discord|Home#:~:text=Discord,support]].
