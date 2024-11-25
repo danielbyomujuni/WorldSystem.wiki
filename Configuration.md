@@ -1,3 +1,6 @@
+> [!CAUTION]  
+> ###### This wiki page is not finished and may contain writing mistakes!
+
 `Index` The [**config.yml**](#config.yml) is divided into 3 sections:  
 - [[General|Configuration#General]]  
 - [[Optimization|Configuration#Optimization]]  
