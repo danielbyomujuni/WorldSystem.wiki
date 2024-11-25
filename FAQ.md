@@ -1,5 +1,5 @@
 ### Here you'll find answers to common questions about the plugin.
-###### If your question isn't answered here, please head to our [[discord server|Home#:~:text=Discord,support]].  
+###### If your question isn't answered here, please head to our [[discord server|Home#:~:text=Discord,Support]].  
 
 > [!CAUTION]  
 > ###### This wiki page is not finished and may contain false information!
