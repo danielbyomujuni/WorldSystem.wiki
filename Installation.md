@@ -17,5 +17,5 @@
 > WorldEdit does also work with this plugin, but FAWE is recommended.  
 
 ## Optional addons
-- If you want money/payment options you need to install [Vault](https://www.spigotmc.org/resources/34315)
-- If you want to use placeholders you need to install [PlaceholderAPI](https://www.spigotmc.org/resources/6245/)
+- If you want money/payment options, you need to install [Vault](https://www.spigotmc.org/resources/34315)
+- If you want to use placeholders, you need to install [PlaceholderAPI](https://www.spigotmc.org/resources/6245/)
