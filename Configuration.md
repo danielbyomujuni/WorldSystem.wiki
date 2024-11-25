@@ -1,4 +1,4 @@
-`Index` The [**config.yml**](#this) is divided into 3 sections:  
+`Index` The [**config.yml**](#config.yml) is divided into 3 sections:  
 - [[General|Configuration#General]]  
 - [[Optimization|Configuration#Optimization]]  
 - [[World|Configuration#World]]
