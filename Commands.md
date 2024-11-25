@@ -1,3 +1,6 @@
+> [!CAUTION]  
+> ###### This wiki page is not finished
+
 This page shows all commands, including with a detailed description of what every command does and the permission for that command.  
 
 ```cmd
