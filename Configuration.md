@@ -1,6 +1,7 @@
-###### config.yml
-The config.yml is divided into 3 sections: `General`, `Optimization` and `World`.  
-<!--TEST: <h3>${\color{#58A6FF}\huge{\textsf{General}}}$</h3>  -->
+`Index` The [**config.yml**](this) is divided into 3 sections:  
+- [[General|Configuration#General]]  
+- [[Optimization|Configuration#Optimization]]  
+- [[World|Configuration#World]]
 
 ### General
 ***
@@ -68,6 +69,8 @@ Time in seconds until a request expires.
 
 ### Optimization
 ***
+> [!CAUTION]  
+> _Please look into our [[FAQ]] first, before you continue with optimization!_
 ```yml
 load_worlds_async: true
 ```
@@ -83,25 +86,38 @@ Time in days after a not used world will be deleted
 Set to -1 to disable
 ```yml
 lagsystem:
-  period_in_seconds: 10 # how often will be checked for entities in seconds
-  entities_per_world: 350 # maximal allowed entities per world
-  garbagecollector: # how often will be unused ram be cleared
+  period_in_seconds: 10
+  entities_per_world: 350
+  garbagecollector: 
     use: false
     period_in_minutes: 5
 ```
+The lagsystem helps to reduce lags.  
+`period_in_seconds` sets how often will be checked for entities in seconds  
+`entities_per_world` sets maximal allowed entities per world  
+`garbagecollector`sets how often will be unused ram be cleared  
 ```yml
 database:
   type: sqlite
   worlds_table_name: worlds_positions
   players_table_name: player_positions
   players_uuids: players_uuids
+
+  sqlite_settings:
+    file: 'plugins/WorldSystem/repository.db'
+
+  mysql_settings:
+    host: 127.0.0.1
+    port: 3306
+    username: root
+    password: YOUR_PASSWORD_HERE
+    database: databaseName
 ```
 You can use the database option to save player positions.  
 First, you need to specify the database type, that you want to use.  
 You can choose between `mysql` and `sqlite`.  
-  
-> [!INFORMATION]
-> To use the mysql database type, you must have already created one.
+> [!IMPORTANT]  
+> _You need to create a database first to use the MySQL database type._
   
 Now you need to set the names for the tables in the database:  
 - The `worlds_table_name: name` is for player positions in WorldSystem worlds 
@@ -109,16 +125,14 @@ Now you need to set the names for the tables in the database:
 - The `players_uuids: name` is for the player UUIDs cache
   
 ```yml
- # Configure here your mysql connection
-  mysql_settings:
-    host: 127.0.0.1
-    port: 3306
-    username: root
-    password: YOUR_PASSWORD_HERE
-    database: database
-  sqlite_settings:
-    # Where the database file should be located
-    file: 'plugins/WorldSystem/repository.db'
+sqlite_settings:
+  file: 'plugins/WorldSystem/repository.db'
 ```
+Under that point, you can set the file location and name of your SQLite.
+```yml
+mysql_settings:
+```
+Under that point, you can configure your MySQL connection if you have one.
+  
 ### World
 ***
