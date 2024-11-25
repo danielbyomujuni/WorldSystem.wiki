@@ -1,5 +1,6 @@
 ###### config.yml
 The config.yml is divided into 3 sections: `General`, `Optimization` and `World`.  
+<!--TEST: <h3>${\color{#58A6FF}\huge{\textsf{General}}}$</h3>  -->
 
 ### General
 ***
@@ -98,7 +99,7 @@ database:
 You can use the database option to save player positions.  
 First, you need to specify the database type, that you want to use.  
 You can choose between `mysql` and `sqlite`.  
-
+  
 > [!INFORMATION]
 > To use the mysql database type, you must have already created one.
   
@@ -106,6 +107,7 @@ Now you need to set the names for the tables in the database:
 - The `worlds_table_name: name` is for player positions in WorldSystem worlds 
 - The `players_table_name: name` is for player positions in normal worlds
 - The `players_uuids: name` is for the player UUIDs cache
+  
 ```yml
  # Configure here your mysql connection
   mysql_settings:
