@@ -1,7 +1,8 @@
 ###### config.yml
 The config.yml is divided into 3 sections: `General`, `Optimization` and `World`.  
 
-## General
+### General
+***
 ```yml
 prefix: '&8[&3WorldSystem&8] &6'
 ```
@@ -64,7 +65,8 @@ request_expires: 20
 ```
 Time in seconds until a request expires.
 
-## Optimization
+### Optimization
+***
 ```yml
 load_worlds_async: true
 ```
@@ -116,4 +118,5 @@ Now you need to set the names for the tables in the database:
     # Where the database file should be located
     file: 'plugins/WorldSystem/repository.db'
 ```
-## World
+### World
+***
