@@ -70,11 +70,12 @@ Time in seconds until a request expires.
 ### Optimization
 ***
 > [!CAUTION]  
-> _Please look into our [[FAQ]] first, before you continue with optimization!_
+> _Please look into our [[FAQ]] first, before you continue with optimization!_  
+[](#load_worlds_async)
 ```yml
 load_worlds_async: true
 ```
-If WorldSystem should load the worlds async if possible (FAWE installed)
+If WorldSystem should load the worlds async if possible (FAWE installed) 
 ```yml
 unloadingtime: 20
 ```
