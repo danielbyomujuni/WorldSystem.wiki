@@ -71,7 +71,7 @@ Time in seconds until a request expires.
 ***
 > [!CAUTION]  
 > _Please look into our [[FAQ]] first, before you continue with optimization!_  
-[](#load_worlds_async)
+<a id="load_worlds_async" /></br>  
 ```yml
 load_worlds_async: true
 ```
