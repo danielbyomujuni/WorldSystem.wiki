@@ -1,5 +1,7 @@
 ###### config.yml
-The config.yml is divided into 3 sections: `General`, `Optimisation` and `World`.  
+The config.yml is divided into 3 sections: `General`, `Optimization` and `World`.  
+
+## General
 ```yml
 prefix: '&8[&3WorldSystem&8] &6'
 ```
@@ -61,3 +63,57 @@ This is usually a lobby or a hub. The `gamemode' has the following options:
 request_expires: 20
 ```
 Time in seconds until a request expires.
+
+## Optimization
+```yml
+load_worlds_async: true
+```
+If WorldSystem should load the worlds async if possible (FAWE installed)
+```yml
+unloadingtime: 20
+```
+When nobody is on a world time until it get unloaded
+```yml
+delete_after: -1
+```
+Time in days after a not used world will be deleted
+Set to -1 to disable
+```yml
+lagsystem:
+  period_in_seconds: 10 # how often will be checked for entities in seconds
+  entities_per_world: 350 # maximal allowed entities per world
+  garbagecollector: # how often will be unused ram be cleared
+    use: false
+    period_in_minutes: 5
+```
+```yml
+database:
+  type: sqlite
+  worlds_table_name: worlds_positions
+  players_table_name: player_positions
+  players_uuids: players_uuids
+```
+You can use the database option to save player positions.  
+First, you need to specify the database type, that you want to use.  
+You can choose between `mysql` and `sqlite`.  
+
+> [!INFORMATION]
+> To use the mysql database type, you must have already created one.
+  
+Now you need to set the names for the tables in the database:  
+- The `worlds_table_name: name` is for player positions in WorldSystem worlds 
+- The `players_table_name: name` is for player positions in normal worlds
+- The `players_uuids: name` is for the player UUIDs cache
+```yml
+ # Configure here your mysql connection
+  mysql_settings:
+    host: 127.0.0.1
+    port: 3306
+    username: root
+    password: YOUR_PASSWORD_HERE
+    database: database
+  sqlite_settings:
+    # Where the database file should be located
+    file: 'plugins/WorldSystem/repository.db'
+```
+## World
