@@ -1,6 +1,9 @@
-Before you are asking me with a problem, have a look at the docs.
+> [!CAUTION]  
+> ###### This wiki page is not finished and may contain false information!
 
-The class SystemWorld is for world loading, creating, ...
+Before you are asking me with a problem, take a look at the docs.
+
+The SystemWorld.class is for world loading, creating, ...
 
 ```java
 // Retrieving a instance of a systemworld
