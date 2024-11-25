@@ -2,7 +2,7 @@
 ###### If your question isn't answered here, please head to our [[discord server|Home]].  
 
 > [!CAUTION]  
-> ###### This wiki page is not finished yet and may contain false information!
+> ###### This wiki page is not finished and may contain false information!
 ***
 
 #### `Q:` How to enable the creation of WorldSystem worlds asynchronously?
