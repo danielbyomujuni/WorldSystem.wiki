@@ -1,19 +1,19 @@
 ###### config.yml
-The config.yml is devided into 3 sections: `General`, `Optimisation` and `World`.  
+The config.yml is divided into 3 sections: `General`, `Optimisation` and `World`.  
 ```yml
 prefix: '&8[&3WorldSystem&8] &6'
 ```
-You can change the prefix which will be shown before each message from this plugin.  
+You can change the prefix that is displayed before each message from this plugin.  
 ```yml
 worldfolder: 'plugins/WorldSystem/Worlds'
 ```
-Sometimes you don't want the worlds to be saved in your `plugins` folder. In this option it can be changed.  
+Sometimes you don't want the worlds to be saved in your `plugins' folder. This option allows you to change that.  
 > [!CAUTION]
 > <i>This feature might get removed</i>
 ```yml
 language: en
 ```
-You can set a language here. The plugin already provides following languages:
+Here you can select a language. The plugin already offers the following languages:
 - `de` Deutsch
 - `en` English
 - `es` Español
@@ -26,20 +26,19 @@ You can set a language here. The plugin already provides following languages:
 - `ru` Русский язык (Russkiĭ âzyk) 
 - `zh` 汉语; 漢語 (Hànyǔ)
 
-However, you can also create your own language by creating a `mylang.yml` and  
-move it to the other languagefiles in `plugins/WorldSystem/languages/`.  
-After setting your messages you can set `language: mylang`.  
+You can also create your own language by creating a `mylang.yml` and moving it to the other language files in `plugins/WorldSystem/languages/`.  
+After setting your messages, you can set `language: mylang`.  
 ```yml
 need_confirm: true
 ```
-If a confirm is needed before auto-update.  
+If a confirmation is needed before auto-update.  
 > [!IMPORTANT]  
-> **The plugin auto updater is broken, so this has no impact**
+> **The plugin auto updater is broken, so this has no effect.**
 ```yml
 contact_authserver: true
 ```
-Whether WorldSystem should contact the Mojang authserver.  
-If set to false, some unknown playernames will not be displayed in the ´gui´ or in `/ws info`.
+Whether WorldSystem should contact the Mojang auth server.  
+If set to false, some unknown player names will not be displayed in the ´gui´ or in `/ws info`.
 ```yml
 spawn:
   gamemode: 2
@@ -52,8 +51,8 @@ spawn:
     yaw: 0
     pitch: 0
 ```
-Location where you will be teleported when a player leaves a WorldSystem world.  
-This is normally a lobby or hub. `gamemode` has following options:
+Location to which the player is teleported when leaving a WorldSystem world.  
+This is usually a lobby or a hub. The `gamemode' has the following options:
 - `0` Survival
 - `1` Creative
 - `2` Adventure
