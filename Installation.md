@@ -14,7 +14,7 @@
 > **FastAsyncWorldEdit is a direct replacement.**
 
 > [!IMPORTANT]
-> WorldEdit does also work with this plugin, but FAWE is recommended.  
+> WorldEdit does also work with this plugin, but FAWE is recommended and tested.  
 
 ## Optional addons
 - If you want money/payment options, you need to install [Vault](https://www.spigotmc.org/resources/34315)
