@@ -1,4 +1,4 @@
-1. [Download WorldSystem](https://github.com/danielbyomujuni/WorldSystem/releases)
+1. [Download WorldSystem](https://github.com/argantiu/WorldSystem-Updated/releases)
 2. [Download FastAsyncWorldEdit](https://intellectualsites.github.io/download/fawe.html) if not already installed
 3. Put "WorldSystem.jar" and "FastAsyncWorldEdit.jar" into your <code>plugins</code> folder
 4. Reboot the server and WorldEdit will generate all necessary files.
