@@ -40,7 +40,7 @@ And of course players can remove other players with `/ws delmember <player>`
 
 #### `Q:` Can I control, what world a player gets?
 > [!TIP]
-Well, you can set up [[World Templates|Setup-world-templates]. And with permissions you can give specific groups a world.
+Well, you can set up [[World Templates|Setup-world-templates]]. And with permissions you can give specific groups a world.
 
 #### `Q:` Can players manage permissions in thier world?
 > [!TIP]
