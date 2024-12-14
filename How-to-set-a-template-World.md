@@ -1,0 +1,1 @@
+[[Go to the new wiki page|Setup-world-templates]]
