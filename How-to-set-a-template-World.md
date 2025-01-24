@@ -1,1 +1,1 @@
-[[Go to the new wiki page|Setup-world-templates]]
+[Go to the new wiki page](https://github.com/Argantiu/WorldSystem-Updated/wiki/Setup-world-templates)
