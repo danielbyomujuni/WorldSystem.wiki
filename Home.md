@@ -7,7 +7,14 @@ Welcome to the WorldSystem wiki!
 <p align="center">
   <a>If you want to contribute something to this wiki, feel free to do so.</a>
 </p>
-  
+
+<p align="center">
+  <a>» </a>
+  <a href="https://github.com/Argantiu/WorldSystem-Updated/wiki"><b>Visit the new wiki</b></a>
+  <a> «</a>
+</p>
+<br>
+<br>
 <p align="center">
   <a>» </a>
   <a href="https://www.spigotmc.org/resources/49756/">Spigot Page</a>
